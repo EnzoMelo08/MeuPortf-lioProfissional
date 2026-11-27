@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enzo Melo – Estudante de Engenharia de Software</title>
+  <meta name="description" content="Portfólio de Enzo Melo, estudante de Engenharia de Software com projetos em Java e Python.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header class="topo">
+    <a class="marca" href="#inicio">Enzo Melo</a>
+    <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu">
+      <a href="#sobre">Sobre</a>
+      <a href="#formacao">Formação</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grade">
+        <div>
+          <h1>Enzo Melo</h1>
+          <p class="hero-sub">Estudante de Engenharia de Software, com projetos em Java e Python e base em banco de dados e gestão de projetos.</p>
+          <div class="botoes">
+            <a class="btn btn-principal" href="#projetos">Ver projetos</a>
+            <a class="btn" href="#contato">Falar comigo</a>
+          </div>
+        </div>
+        <pre class="codigo" aria-label="Resumo em formato de código"><code><span class="c">// resumo</span>
+<span class="k">class</span> <span class="t">Enzo</span> {
+  curso    = <span class="s">"Engenharia de Software"</span>;
+  semestre = <span class="n">3</span>;
+  formatura = <span class="s">"12/2029"</span>;
+  linguagens = [<span class="s">"Java"</span>, <span class="s">"Python"</span>, <span class="s">"Java Script"</span>];
+  banco    = <span class="s">"MySQL"</span>;
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="secao">
+      <div class="container duas-colunas">
+        <div>
+          <h2>Sobre mim</h2>
+          <p>Tenho 18 anos e estou no 3º semestre de Engenharia de Software, com formatura prevista para dezembro de 2029.</p>
+          <p>Terminei o ensino médio integrado ao SENAI, no curso de Desenvolvimento de Sistemas. Lá aprendi lógica de programação e banco de dados, desenvolvi projetos reais em Java e pratiquei gestão de grupo e de projetos.</p>
+          <p>Hoje continuo criando projetos para aprender, e busco minha primeira oportunidade na área de tecnologia.</p>
+        </div>
+        <dl class="fatos">
+          <div><dt>Curso atual</dt><dd>Engenharia de Software, 3º semestre</dd></div>
+          <div><dt>Previsão de formatura</dt><dd>Dezembro de 2029</dd></div>
+          <div><dt>Linguagens</dt><dd>Java e Python</dd></div>
+          <div><dt>Interesse</dt><dd>Estágio e desenvolvimento de sistemas</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao" class="secao secao-escura">
+      <div class="container">
+        <h2>Formação</h2>
+        <ol class="linha-tempo">
+          <li>
+            <span class="periodo">Em andamento, conclusão em dezembro de 2029</span>
+            <h3>Engenharia de Software</h3>
+            <p>Graduação em andamento, atualmente no 3º semestre.</p>
+          </li>
+          <li>
+            <span class="periodo">Concluído</span>
+            <h3>Ensino médio integrado ao SENAI, Desenvolvimento de Sistemas</h3>
+            <p>Lógica de programação, banco de dados, projetos reais desenvolvidos em Java, gestão de grupo e gestão de projetos.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="secao">
+      <div class="container">
+        <h2>Projetos</h2>
+        <p class="intro">Projetos desenvolvidos para aprendizado.</p>
+        <div class="projetos">
+          <article class="projeto">
+            <div class="tags"><span>Java</span><span>Banco de dados</span></div>
+            <h3>E-commerce</h3>
+            <p>Loja virtual desenvolvida em Java, com autenticação de funcionários e verificação dos produtos em banco de dados.</p>
+          </article>
+          <article class="projeto">
+            <div class="tags"><span>Python</span></div>
+            <h3>Gestão de lanchonete</h3>
+            <p>Sistema em Python com autenticação de funcionários, gestão de pagamentos e controle do estoque de produtos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HABILIDADES E CERTIFICAÇÕES -->
+    <section id="habilidades" class="secao secao-clara">
+      <div class="container duas-colunas">
+        <div>
+          <h2>Habilidades</h2>
+          <ul class="chips">
+            <li>Java</li>
+            <li>Python</li>
+            <li>Lógica de programação</li>
+            <li>Banco de dados</li>
+            <li>Excel avançado</li>
+            <li>Gestão de projetos</li>
+            <li>Gestão de grupo</li>
+          </ul>
+        </div>
+        <div>
+          <h2>Certificações</h2>
+          <div class="cert">
+            <h3>Excel avançado</h3>
+            <p>SENAI, curso realizado em 2022.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="secao secao-escura">
+      <div class="container">
+        <h2>Contato</h2>
+        <p class="intro">Vamos conversar sobre estágio, projetos ou oportunidades.</p>
+        <div class="botoes">
+          <a class="btn btn-principal" href="mailto:enzoomelo08@gmail.com">enzoomelo08@gmail.com</a>
+          <a class="btn btn-claro" href="https://wa.me/5511913755720" target="_blank" rel="noopener">WhatsApp (11) 91375-5720</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">© <span id="ano"></span> Enzo Melo. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
