@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="LINK-DO-SEU-PORTFOLIO"><img src="https://img.shields.io/badge/🌐_Ver_portf%C3%B3lio_interativo-4f46e5?style=for-the-badge"></a>
+  <a href="https://enzomelo08.github.io/MeuPortf-lioProfissional/"><img src="https://img.shields.io/badge/🌐_Ver_portf%C3%B3lio_interativo-4f46e5?style=for-the-badge"></a>
   <a href="mailto:enzoomelo08@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://wa.me/5511913755720"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"></a>
 </p>
